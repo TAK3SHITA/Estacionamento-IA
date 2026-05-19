@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movimentações | Estacionamento</title>
+    <script type="module" src="../js/pages/movimentacoes.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <template id="page-content">
+        <section class="grid gap-6 xl:grid-cols-2">
+          <form id="form-entrada" class="card space-y-4">
+            <div class="flex items-center justify-between gap-3">
+              <div>
+                <h2 class="text-base font-bold text-slate-900 dark:text-white">Registrar entrada</h2>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Informe a placa de um veículo ativo.</p>
+              </div>
+              <span data-heroicon="plus" class="h-5 w-5 text-primary"></span>
+            </div>
+            <div>
+              <label for="placa-entrada" class="label">Placa</label>
+              <input id="placa-entrada" class="input uppercase" maxlength="8" placeholder="ABC1D23" required />
+            </div>
+            <button class="btn-primary" type="submit">
+              <span data-heroicon="check"></span>
+              Confirmar entrada
+            </button>
+          </form>
+
+          <form id="form-saida" class="card space-y-4">
+            <div class="flex items-center justify-between gap-3">
+              <div>
+                <h2 class="text-base font-bold text-slate-900 dark:text-white">Registrar saída</h2>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Encerre uma movimentação aberta.</p>
+              </div>
+              <span data-heroicon="currency-dollar" class="h-5 w-5 text-primary"></span>
+            </div>
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div>
+                <label for="placa-saida" class="label">Placa</label>
+                <input id="placa-saida" class="input uppercase" maxlength="8" placeholder="ABC1D23" required />
+              </div>
+              <div>
+                <label for="valor-saida" class="label">Valor cobrado</label>
+                <input id="valor-saida" class="input" type="number" min="0" step="0.01" placeholder="0,00" required />
+              </div>
+            </div>
+            <button class="btn-danger" type="submit">
+              <span data-heroicon="check"></span>
+              Confirmar saída
+            </button>
+          </form>
+        </section>
+      </template>
+    </div>
+  </body>
+</html>

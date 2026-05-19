@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Histórico | Estacionamento</title>
+    <script type="module" src="../js/pages/historico.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <template id="page-content">
+        <section class="space-y-6">
+          <form id="filtros-historico" class="card grid gap-4 lg:grid-cols-5">
+            <div>
+              <label for="filtro-placa" class="label">Placa</label>
+              <input id="filtro-placa" class="input uppercase" placeholder="ABC1D23" />
+            </div>
+            <div>
+              <label for="filtro-inicio" class="label">Data inicial</label>
+              <input id="filtro-inicio" class="input" type="date" />
+            </div>
+            <div>
+              <label for="filtro-fim" class="label">Data final</label>
+              <input id="filtro-fim" class="input" type="date" />
+            </div>
+            <div>
+              <label for="filtro-status" class="label">Status</label>
+              <select id="filtro-status" class="input">
+                <option value="">Todos</option>
+                <option value="aberta">Aberta</option>
+                <option value="encerrada">Encerrada</option>
+              </select>
+            </div>
+            <div class="flex items-end gap-2">
+              <button class="btn-primary w-full" type="submit">
+                <span data-heroicon="funnel"></span>
+                Filtrar
+              </button>
+              <button id="limpar-filtros" class="btn-secondary px-3" type="button" aria-label="Limpar filtros">
+                <span data-heroicon="check"></span>
+              </button>
+            </div>
+          </form>
+
+          <section class="card">
+            <div class="overflow-x-auto">
+              <table class="w-full min-w-[980px]">
+                <thead class="table-head">
+                  <tr>
+                    <th class="px-4 py-3">Placa</th>
+                    <th class="px-4 py-3">Veículo</th>
+                    <th class="px-4 py-3">Cliente</th>
+                    <th class="px-4 py-3">Entrada</th>
+                    <th class="px-4 py-3">Saída</th>
+                    <th class="px-4 py-3">Valor</th>
+                    <th class="px-4 py-3">Status</th>
+                  </tr>
+                </thead>
+                <tbody id="tabela-historico"></tbody>
+              </table>
+            </div>
+
+            <div class="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+              <p id="info-historico" class="text-sm text-slate-500 dark:text-slate-400"></p>
+              <div class="flex gap-2">
+                <button id="historico-anterior" class="btn-secondary" type="button">Anterior</button>
+                <button id="historico-proxima" class="btn-secondary" type="button">Próxima</button>
+              </div>
+            </div>
+          </section>
+        </section>
+      </template>
+    </div>
+  </body>
+</html>
