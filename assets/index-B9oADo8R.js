@@ -1,0 +1,1 @@
+import{b as o,c as a,s as n,r}from"./auth-DYPubi1v.js";async function s(){if(!o()){window.location.href=a("login.html");return}const{data:i}=await n.auth.getSession();if(i.session){await r();return}window.location.href=a("login.html")}s();

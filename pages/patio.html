@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pátio | Estacionamento</title>
+    <script type="module" crossorigin src="../assets/patio-CLj0JWOU.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/auth-DYPubi1v.js">
+    <link rel="modulepreload" crossorigin href="../assets/formatters-ByqbfgLz.js">
+    <link rel="modulepreload" crossorigin href="../assets/layout-C1dVBDqN.js">
+    <link rel="stylesheet" crossorigin href="../assets/auth-DGmSOu07.css">
+  </head>
+  <body>
+    <div id="app">
+      <template id="page-content">
+        <section class="card">
+          <div class="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <h2 class="text-base font-bold text-slate-900 dark:text-white">Veículos no pátio</h2>
+              <p class="text-sm text-slate-500 dark:text-slate-400">Somente movimentações abertas.</p>
+            </div>
+            <button id="atualizar-patio" class="btn-secondary" type="button">
+              <span data-heroicon="magnifying-glass"></span>
+              Atualizar
+            </button>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full min-w-[860px]">
+              <thead class="table-head">
+                <tr>
+                  <th class="px-4 py-3">Placa</th>
+                  <th class="px-4 py-3">Marca</th>
+                  <th class="px-4 py-3">Modelo</th>
+                  <th class="px-4 py-3">Cliente</th>
+                  <th class="px-4 py-3">Tipo</th>
+                  <th class="px-4 py-3">Entrada</th>
+                </tr>
+              </thead>
+              <tbody id="tabela-patio"></tbody>
+            </table>
+          </div>
+
+          <div class="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <p id="info-patio" class="text-sm text-slate-500 dark:text-slate-400"></p>
+            <div class="flex gap-2">
+              <button id="patio-anterior" class="btn-secondary" type="button">Anterior</button>
+              <button id="patio-proxima" class="btn-secondary" type="button">Próxima</button>
+            </div>
+          </div>
+        </section>
+      </template>
+    </div>
+  </body>
+</html>
